@@ -1,0 +1,57 @@
+.box{
+    width: 200px;
+    height: 150px;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: center;
+
+}
+.item{
+    width: 30px;
+    height: 30px;
+    background-color: yellow;
+    margin: 5px;
+}
+.box.box-2{
+    width: 200px;
+    height: 150px;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: flex-end;
+}
+.box.box-3{
+    justify-content: space-between;
+}
+.box.box-4{
+    justify-content: space-around;
+}
+.box.box-5{
+    justify-content: space-evenly;
+}
+.box.box-6{
+    align-items: flex-start;
+}
+.box.box-7{
+    align-items: center;
+}
+.box.box-8{
+    align-items: flex-end;
+}
+.box.box-9{
+    flex-direction: column;
+}
+.box.box-10{
+    flex-direction: column;
+    justify-content: center;
+}
+.box.box-11{
+    flex-direction: row-reverse;
+}
+.box.box-12{
+    flex-wrap: wrap;
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
